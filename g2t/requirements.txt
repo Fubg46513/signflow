@@ -1,0 +1,5 @@
+# 核心：模型与训练（CPU 也能跑；有 CUDA 的机器装对应 CUDA 版）
+torch>=2.0
+
+# 可选但强烈建议：论文里报官方 BLEU 与 signature（tok:zh）
+sacrebleu>=2.3

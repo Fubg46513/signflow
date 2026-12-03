@@ -1,0 +1,206 @@
+{
+ "train": {
+  "n": 18401,
+  "unique_text": 6578,
+  "dup_sentences": 11823,
+  "dup_ratio": 0.6425,
+  "top_repeated": [
+   {
+    "text": "他是谁？",
+    "count": 6
+   },
+   {
+    "text": "为什么？",
+    "count": 6
+   },
+   {
+    "text": "你喜欢什么运动？",
+    "count": 6
+   },
+   {
+    "text": "你们学校在哪里？",
+    "count": 6
+   },
+   {
+    "text": "我不喜欢吃香蕉。",
+    "count": 6
+   }
+  ]
+ },
+ "dev": {
+  "n": 1077,
+  "unique_text": 797,
+  "dup_sentences": 280,
+  "dup_ratio": 0.26,
+  "top_repeated": [
+   {
+    "text": "他今年四岁。",
+    "count": 2
+   },
+   {
+    "text": "今天星期几？",
+    "count": 2
+   },
+   {
+    "text": "你和小张什么时候认识的？",
+    "count": 2
+   },
+   {
+    "text": "他们下午要做什么？",
+    "count": 2
+   },
+   {
+    "text": "他们想什么时候去买椅子？",
+    "count": 2
+   }
+  ]
+ },
+ "test": {
+  "n": 1176,
+  "unique_text": 798,
+  "dup_sentences": 378,
+  "dup_ratio": 0.3214,
+  "top_repeated": [
+   {
+    "text": "我要去超市买椅子，你去吗？",
+    "count": 2
+   },
+   {
+    "text": "他每天回来都很累。",
+    "count": 2
+   },
+   {
+    "text": "这块手表是你的吗？",
+    "count": 2
+   },
+   {
+    "text": "你看见我的杯子吗？",
+    "count": 2
+   },
+   {
+    "text": "左边的房间是我爸爸妈妈的，他们的房间很大。",
+    "count": 2
+   }
+  ]
+ },
+ "dev_in_train_text": {
+  "n": 1077,
+  "leaked": 2,
+  "ratio": 0.0019,
+  "leaked_len_mean": 8.0,
+  "examples": [
+   {
+    "id": "S000201_P0004_T00",
+    "text": "我每天六点起床。",
+    "gloss": [
+     "我",
+     "每天",
+     "早",
+     "6",
+     "起床"
+    ]
+   },
+   {
+    "id": "S000201_P0008_T00",
+    "text": "我每天六点起床。",
+    "gloss": [
+     "我",
+     "每天",
+     "早",
+     "6",
+     "起床"
+    ]
+   }
+  ]
+ },
+ "dev_in_train_gloss": {
+  "leaked": 1,
+  "ratio": 0.0009
+ },
+ "test_in_train_text": {
+  "n": 1176,
+  "leaked": 2,
+  "ratio": 0.0017,
+  "leaked_len_mean": 13.0,
+  "examples": [
+   {
+    "id": "S000201_P0000_T00",
+    "text": "我每天六点起床。",
+    "gloss": [
+     "我",
+     "每天",
+     "早",
+     "6",
+     "起床"
+    ]
+   },
+   {
+    "id": "S004197_P0000_T00",
+    "text": "没有福气的人好吃，没有理想的人好睡。",
+    "gloss": [
+     "没",
+     "福气",
+     "人",
+     "好",
+     "吃",
+     "没有",
+     "理想",
+     "人",
+     "好",
+     "睡觉"
+    ]
+   }
+  ]
+ },
+ "test_in_train_gloss": {
+  "leaked": 1,
+  "ratio": 0.0009
+ },
+ "gloss_multi_text": {
+  "gloss_sequences": 7386,
+  "with_multiple_texts": 8,
+  "ratio": 0.0011,
+  "examples": [
+   {
+    "gloss": [
+     "他",
+     "我",
+     "同学"
+    ],
+    "texts": [
+     "他是我同学。",
+     "他是我的同学。"
+    ]
+   },
+   {
+    "gloss": [
+     "中国",
+     "菜",
+     "味道",
+     "好"
+    ],
+    "texts": [
+     "中国菜好吃吗？",
+     "中国菜很好吃。"
+    ]
+   },
+   {
+    "gloss": [
+     "你",
+     "想",
+     "吃",
+     "什么"
+    ],
+    "texts": [
+     "你想吃什么？",
+     "那你还想吃什么？"
+    ]
+   }
+  ]
+ },
+ "performances_per_sentence": {
+  "unique_sentences": 7376,
+  "avg_performances": 2.8,
+  "max_performances": 6
+ }
+}

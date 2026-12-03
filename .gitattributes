@@ -1,0 +1,17 @@
+# 统一换行符：脚本一律 LF，避免在 Linux/服务器上出现 \r 导致 bad interpreter
+* text=auto eol=lf
+*.sh   text eol=lf
+*.py   text eol=lf
+*.md   text eol=lf
+*.json text eol=lf
+
+# 二进制：不做任何转换与 diff
+*.pt    binary
+*.onnx  binary
+*.npz   binary
+*.task  binary
+*.mp4   binary
+*.jpg   binary
+*.png   binary
+*.wav   binary
+*.zip   binary

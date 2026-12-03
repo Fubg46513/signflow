@@ -1,0 +1,8 @@
+numpy>=1.24
+opencv-python>=4.8
+mediapipe>=0.10.15
+torch>=2.0
+fastapi>=0.110
+uvicorn[standard]>=0.27
+pillow>=10.0          # 演示视频界面（tools/make_demo.py）
+imageio-ffmpeg>=0.4   # 演示视频 H.264 编码，浏览器可直接播放

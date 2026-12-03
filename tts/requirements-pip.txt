@@ -1,0 +1,6 @@
+# Optional pip-only list.
+# On Windows, prefer environment.yml so NumPy and SoundDevice are installed
+# as prebuilt conda-forge packages.
+piper-tts
+numpy
+sounddevice

@@ -1,0 +1,35 @@
+# ==========================================================
+# SignFlow-Suite / .gitignore
+# 原则：只提交"代码 + 权重 + 文档 + 成片"，数据与运行产物一律不入库。
+# ==========================================================
+
+# ---------- 数据集（体积大户 + 版权原因，不随仓库分发）----------
+slr/data/
+g2t/data/
+
+# ---------- 本地清理暂存（cleanup.py 的回收目录）----------
+_trash/
+_archive/
+
+# ---------- 运行产物 ----------
+*.log
+slr/scan_dev*.csv
+demo/_*.png
+demo/*.wav
+tts/output/
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+
+# ---------- 系统 / 编辑器 ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
